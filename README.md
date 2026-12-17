@@ -7,6 +7,8 @@
 - **Inventario maestro:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md)
 - **Prompts y contexto de continuación:** [`docs/CONTINUACION.md`](docs/CONTINUACION.md)
 - **Encargo de cierre para las sesiones originales:** [`docs/CIERRE-POR-SESION.md`](docs/CIERRE-POR-SESION.md)
+- **Derechos y patentes (guía preliminar):** [`docs/DERECHOS-Y-PATENTES.md`](docs/DERECHOS-Y-PATENTES.md)
+- **Ideas y plan de lanzamiento:** [`docs/IDEAS-Y-LANZAMIENTO.md`](docs/IDEAS-Y-LANZAMIENTO.md)
 - **Proyección económica preliminar:** [`docs/PROYECCION.md`](docs/PROYECCION.md)
 - **Paquete documental:** [`Todo-portafolio.zip`](Todo-portafolio.zip)
 
