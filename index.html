@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Todo | Portafolio OneZero</title>
+  <style>
+    :root { --ink:#edf3ff; --muted:#aebbd0; --panel:#182235; --line:#30405a; --accent:#78d0ba; --bg:#0d1420; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:radial-gradient(circle at top,#1b2940 0,var(--bg) 55%); }
+    main { width:min(1120px,calc(100% - 32px)); margin:auto; padding:42px 0 64px; }
+    header { margin-bottom:28px; }
+    h1 { margin:0 0 8px; font-size:clamp(32px,7vw,62px); line-height:1; }
+    h2 { font-size:18px; margin:0 0 6px; }
+    p { margin:8px 0; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+    article { min-height:210px; display:flex; flex-direction:column; padding:18px; border:1px solid var(--line); border-radius:16px; background:linear-gradient(145deg,var(--panel),#111827); }
+    article.pending { border-style:dashed; }
+    .status { margin:0 0 12px; color:var(--accent); font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .actions { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; }
+    a { color:var(--ink); text-decoration:none; }
+    .actions a { padding:9px 12px; border:1px solid var(--line); border-radius:999px; font-weight:760; }
+    .actions a:first-child { background:var(--accent); color:#091510; border-color:var(--accent); }
+    footer { margin-top:28px; border-top:1px solid var(--line); padding-top:18px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Todo</h1>
+    <p>Índice público de los proyectos OneZero / Infinite Tree. Cada juego mantiene su propia web y su propio repositorio.</p>
+  </header>
+  <section class="grid" aria-label="Proyectos">
+    <article>
+      <div class="status">Web y release disponibles</div><h2>Juega EnCicla</h2>
+      <p>Demo arcade offline sobre bicicletas públicas. Demo no oficial; mapa y datos aproximados.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/BicicletasUno/">Abrir web</a><a href="https://github.com/juanfeliperico369-stack/BicicletasUno">Repositorio</a><a href="https://github.com/juanfeliperico369-stack/BicicletasUno/releases/tag/v3.17.1">Release v3.17.1</a></div>
+    </article>
+    <article>
+      <div class="status">Web y release disponibles</div><h2>El Metro</h2>
+      <p>Simulación offline del Valle de Aburrá y sus sistemas de transporte.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/MetroZero/">Abrir web</a><a href="https://github.com/juanfeliperico369-stack/MetroZero">Repositorio</a><a href="https://github.com/juanfeliperico369-stack/MetroZero/releases/tag/v3.17.0">Release v3.17.0</a></div>
+    </article>
+    <article>
+      <div class="status">Versión por reconciliar</div><h2>Motor City</h2>
+      <p>Motor compartido de mundo abierto. README v4.0.0 y release observada v5.5.2: comparar antes de publicar.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/motorcity/">Abrir web</a><a href="https://github.com/juanfeliperico369-stack/motorcity">Repositorio</a><a href="https://github.com/juanfeliperico369-stack/motorcity/releases/tag/v5.5.2">Release v5.5.2</a></div>
+    </article>
+    <article>
+      <div class="status">Dos ediciones</div><h2>Run City</h2>
+      <p>Juego central de mundo abierto con ediciones Orbe y Directo.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/Run-City/">Orbe</a><a href="https://juanfeliperico369-stack.github.io/Run-City/directo/">Directo</a><a href="https://github.com/juanfeliperico369-stack/Run-City">Repositorio</a></div>
+    </article>
+    <article>
+      <div class="status">Dos ediciones</div><h2>Run Scooter</h2>
+      <p>Corredor 3D sin fin con Original y Orbe. Sin Release GitHub observada.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/RunRunZero/">Original</a><a href="https://juanfeliperico369-stack.github.io/RunRunZero/orbe/">Orbe</a><a href="https://github.com/juanfeliperico369-stack/RunRunZero">Repositorio</a></div>
+    </article>
+    <article>
+      <div class="status">Dos releases Android observadas</div><h2>Brazaletes del Poder</h2>
+      <p>RPG web y Roblox: Original y Ánima. Los assets consultados son prueba/debug o sin firmar.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/RobloxPower/">Original</a><a href="https://juanfeliperico369-stack.github.io/RobloxPower/anima/">Ánima</a><a href="https://github.com/juanfeliperico369-stack/RobloxPower">Repositorio</a></div>
+    </article>
+    <article>
+      <div class="status">Sin Release GitHub observada</div><h2>Doc Element</h2>
+      <p>Juego educativo arcade de química con Original y Lab.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/doczero/">Original</a><a href="https://juanfeliperico369-stack.github.io/doczero/lab/">Lab</a><a href="https://github.com/juanfeliperico369-stack/doczero">Repositorio</a></div>
+    </article>
+    <article>
+      <div class="status">Sin Release GitHub observada</div><h2>NEXUS CAOS</h2>
+      <p>Juego de cartas elementales con Original y Eclipse.</p>
+      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/unonexus/">Original</a><a href="https://juanfeliperico369-stack.github.io/unonexus/eclipse/">Eclipse</a><a href="https://github.com/juanfeliperico369-stack/unonexus">Repositorio</a></div>
+    </article>
+    <article class="pending">
+      <div class="status">Contexto insuficiente</div><h2>UnoCero</h2>
+      <p>Solo hay README: no afirmar producto, build, derechos o lanzamiento sin más contexto.</p>
+      <div class="actions"><a href="https://github.com/juanfeliperico369-stack/UnoCero">Repositorio</a></div>
+    </article>
+    <article class="pending">
+      <div class="status">Contexto insuficiente</div><h2>expreso / coffeezero</h2>
+      <p>Solo hay README mínimo: no afirmar app, juego, marca, build o lanzamiento sin más contexto.</p>
+      <div class="actions"><a href="https://github.com/juanfeliperico369-stack/expreso">Repositorio</a></div>
+    </article>
+  </section>
+  <footer>
+    <p><strong>Estado:</strong> corte verificable al 17 de diciembre de 2026. Los enlaces de GitHub Pages deben comprobarse desde el dispositivo final.</p>
+    <p><a href="docs/PORTAFOLIO.md">Inventario y documentación</a> · <a href="docs/PROYECCION.md">Proyección económica</a> · <a href="docs/CONTINUACION.md">Contexto para otra IA</a></p>
+  </footer>
+</main>
+</body>
+</html>
