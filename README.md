@@ -6,6 +6,7 @@
 - **Si GitHub Pages está activado:** `https://juanfeliperico369-stack.github.io/Todo/`
 - **Inventario maestro:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md)
 - **Prompts y contexto de continuación:** [`docs/CONTINUACION.md`](docs/CONTINUACION.md)
+- **Encargo de cierre para las sesiones originales:** [`docs/CIERRE-POR-SESION.md`](docs/CIERRE-POR-SESION.md)
 - **Proyección económica preliminar:** [`docs/PROYECCION.md`](docs/PROYECCION.md)
 - **Paquete documental:** [`Todo-portafolio.zip`](Todo-portafolio.zip)
 
