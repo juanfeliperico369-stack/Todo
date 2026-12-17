@@ -7,5 +7,6 @@
 - **Inventario maestro:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md)
 - **Prompts y contexto de continuación:** [`docs/CONTINUACION.md`](docs/CONTINUACION.md)
 - **Proyección económica preliminar:** [`docs/PROYECCION.md`](docs/PROYECCION.md)
+- **Paquete documental:** [`Todo-portafolio.zip`](Todo-portafolio.zip)
 
 Este repositorio no fusiona ni sustituye el HTML ejecutable de cada proyecto. Cada juego conserva su propio repositorio, build y páginas web. UnoCero y expreso quedan marcados como pendientes porque su único contenido disponible es un README mínimo; no se inventó funcionalidad ni distribución.
