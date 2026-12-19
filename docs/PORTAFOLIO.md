@@ -1,12 +1,12 @@
 # Inventario maestro
 
-Corte verificable: 17 de diciembre de 2026.
+Corte verificable: 17 de diciembre de 2026 (Motor City, al 19 de diciembre).
 
 | Proyecto | Repositorio | Web | Estado observado |
 |---|---|---|---|
 | Juega EnCicla | [Repo](https://github.com/juanfeliperico369-stack/BicicletasUno) | [Web](https://juanfeliperico369-stack.github.io/BicicletasUno/) | Release v3.17.1; APKs etiquetados como debug. Demo no oficial. |
 | El Metro | [Repo](https://github.com/juanfeliperico369-stack/MetroZero) | [Web](https://juanfeliperico369-stack.github.io/MetroZero/) | Release v3.17.0; APK 3D observado. |
-| Motor City | [Repo](https://github.com/juanfeliperico369-stack/motorcity) | [Web](https://juanfeliperico369-stack.github.io/motorcity/) | Release v5.5.2; el README visible declara v4.0.0 y debe reconciliarse. |
+| Motor City | [Repo](https://github.com/juanfeliperico369-stack/motorcity) | [Web](https://juanfeliperico369-stack.github.io/motorcity/) | **5.10.0** (reconciliado el 19‑dic: [`docs/ESTADO-Y-DISTRIBUCION.md`](https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/ESTADO-Y-DISTRIBUCION.md)). La release v5.10.0 trae la APK de **depuración**, la web en un HTML, el código para leer y `SHA256SUMS.txt`. |
 | Run City | [Repo](https://github.com/juanfeliperico369-stack/Run-City) | [Orbe](https://juanfeliperico369-stack.github.io/Run-City/) / [Directo](https://juanfeliperico369-stack.github.io/Run-City/directo/) | Release v0.49.0-b185032 con RunCity y RunCityDirecto. |
 | Run Scooter | [Repo](https://github.com/juanfeliperico369-stack/RunRunZero) | [Original](https://juanfeliperico369-stack.github.io/RunRunZero/) / [Orbe](https://juanfeliperico369-stack.github.io/RunRunZero/orbe/) | README declara v2.6.0; no se observó GitHub Release. |
 | Brazaletes del Poder | [Repo](https://github.com/juanfeliperico369-stack/RobloxPower) | [Original](https://juanfeliperico369-stack.github.io/RobloxPower/) / [Ánima](https://juanfeliperico369-stack.github.io/RobloxPower/anima/) | Releases v0.8.1 y anima-v1.0.0; assets observados prueba/debug o sin firmar. |

@@ -5,6 +5,10 @@
 - **Abrir el índice:** [`index.html`](index.html)
 - **Si GitHub Pages está activado:** `https://juanfeliperico369-stack.github.io/Todo/`
 - **Inventario maestro:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md)
+- **El prompt del gestor de todos los proyectos:** [`docs/PROMPT-GESTOR-TODO.md`](docs/PROMPT-GESTOR-TODO.md)
+- **El prompt de cada sección:** [`docs/PROMPTS.md`](docs/PROMPTS.md)
+- **Registro de trabajos:** [`docs/REGISTRO.md`](docs/REGISTRO.md)
+- **Decisiones que esperan al autor:** [`docs/DECISIONES-PENDIENTES.md`](docs/DECISIONES-PENDIENTES.md)
 - **Prompts y contexto de continuación:** [`docs/CONTINUACION.md`](docs/CONTINUACION.md)
 - **Encargo de cierre para las sesiones originales:** [`docs/CIERRE-POR-SESION.md`](docs/CIERRE-POR-SESION.md)
 - **Derechos y patentes (guía preliminar):** [`docs/DERECHOS-Y-PATENTES.md`](docs/DERECHOS-Y-PATENTES.md)
