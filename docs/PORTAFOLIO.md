@@ -13,7 +13,7 @@ Corte verificable: 17 de diciembre de 2026.
 | Doc Element | [Repo](https://github.com/juanfeliperico369-stack/doczero) | [Original](https://juanfeliperico369-stack.github.io/doczero/) / [Lab](https://juanfeliperico369-stack.github.io/doczero/lab/) | Sin GitHub Release observada; verificar página de descargas. |
 | NEXUS CAOS | [Repo](https://github.com/juanfeliperico369-stack/unonexus) | [Original](https://juanfeliperico369-stack.github.io/unonexus/) / [Eclipse](https://juanfeliperico369-stack.github.io/unonexus/eclipse/) | Sin GitHub Release observada; README menciona APK en Releases. |
 | UnoCero | [Repo](https://github.com/juanfeliperico369-stack/UnoCero) | Pendiente | Solo README `UnoCero`. Sin producto o build identificado. |
-| expreso | [Repo](https://github.com/juanfeliperico369-stack/expreso) | Pendiente | Solo README `expreso / coffeezero`. Sin producto o build identificado. |
+| expreso | [Repo](https://github.com/juanfeliperico369-stack/expreso) | — | **Cerrado por el autor (19‑dic‑2026).** Solo tiene un README (`expreso / coffeezero`). |
 
 ## Material disponible en los repositorios
 

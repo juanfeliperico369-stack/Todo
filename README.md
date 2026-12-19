@@ -6,6 +6,7 @@
 - **Si GitHub Pages está activado:** `https://juanfeliperico369-stack.github.io/Todo/`
 - **Inventario maestro:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md)
 - **Prompts y contexto de continuación:** [`docs/CONTINUACION.md`](docs/CONTINUACION.md)
+- **Prompt de la sección encargada de todos los proyectos:** [`docs/PROMPT-ENCARGADO-TODO.md`](docs/PROMPT-ENCARGADO-TODO.md)
 - **Encargo de cierre para las sesiones originales:** [`docs/CIERRE-POR-SESION.md`](docs/CIERRE-POR-SESION.md)
 - **Derechos y patentes (guía preliminar):** [`docs/DERECHOS-Y-PATENTES.md`](docs/DERECHOS-Y-PATENTES.md)
 - **Ideas y plan de lanzamiento:** [`docs/IDEAS-Y-LANZAMIENTO.md`](docs/IDEAS-Y-LANZAMIENTO.md)

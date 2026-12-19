@@ -30,4 +30,4 @@ Trabajar en [unonexus](https://github.com/juanfeliperico369-stack/unonexus). Lee
 Trabajar en [UnoCero](https://github.com/juanfeliperico369-stack/UnoCero). Solo existe README mínimo. No inventar producto, build o derechos. Requerir propósito, público, estado, autores y plataforma.
 
 ## expreso
-Trabajar en [expreso](https://github.com/juanfeliperico369-stack/expreso). Solo existe README mínimo. No asumir que sea café, app o juego. Requerir propósito, público, estado, autores y plataforma.
+**Cerrado por el autor el 19‑dic‑2026**: otro producto salió antes. No se trabaja en él. El repositorio solo tiene un README (`expreso / coffeezero`).
