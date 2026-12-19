@@ -42,3 +42,29 @@ Estos cambios de estado están abiertos y no sustituyen la entrega completa:
 - [unonexus #3](https://github.com/juanfeliperico369-stack/unonexus/pull/3)
 - [UnoCero #2](https://github.com/juanfeliperico369-stack/UnoCero/pull/2)
 - [expreso #2](https://github.com/juanfeliperico369-stack/expreso/pull/2)
+
+## Respuestas de las sesiones
+
+### Motor City · 19‑dic‑2026 · el Claude central
+- **Versión reconciliada:** 5.10.0 en `VERSION.json`, `js/00-nucleo.js` y el README. Lo publicado en la web todavía estaba armado con la 5.9.1 y se reconstruyó.
+- **Compatibilidad de cada consumidor:**
+  - Run City trae Motor City 6 a un commit fijo con huellas (81c0241);
+  - EnCicla, El Metro y Run Scooter tienen `motor-city/` 5.5.1 solo como referencia: sus juegos no lo cargan.
+
+  Está en [`docs/ESTADO-Y-DISTRIBUCION.md`](https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/ESTADO-Y-DISTRIBUCION.md) § 3.
+- **Los dos HTML:**
+  - el jugable, `dist/juegos/getaway.html`;
+  - el del código fuente, `dist/MOTOR-CITY-CODIGO.html` (`node motor.mjs codigo`).
+- **Distribución reproducible:** `apk-juegos.yml` publica la release `v<VERSION.json>` con la APK de depuración (dicha así), la web, el código y `SHA256SUMS.txt`.
+- **Issues:**
+  - **#14 (V4):** hecho en la 5.1.0, con su prueba en la QA;
+  - **#6:** lo reemplazó la decisión del autor de que cada juego tenga su sección. Queda abierto hasta que el autor lo confirme ([`DECISIONES-PENDIENTES.md`](DECISIONES-PENDIENTES.md)).
+- **Pruebas:**
+  - `node motor.mjs construir`;
+  - `node motor.mjs prueba`: 146 bien;
+  - 44 de las 50 de `motor-v6/tests`. Las otras 6 necesitan los datos de Orbe de Run City y corren en su flujo de GitHub.
+- **Prompt de la sección:** [`docs/PROMPT-SECCION-MOTOR.md`](https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/PROMPT-SECCION-MOTOR.md).
+- **Abierto:**
+  - la llave estable de la APK (necesita un secreto del autor);
+  - los ganchos de Turno Cero en Motor City 6;
+  - la T1 de Turno Cero, que es de su sección.
