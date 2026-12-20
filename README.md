@@ -13,3 +13,6 @@
 - **Paquete documental:** [`Todo-portafolio.zip`](Todo-portafolio.zip)
 
 Este repositorio no fusiona ni sustituye el HTML ejecutable de cada proyecto. Cada juego conserva su propio repositorio, build y páginas web. UnoCero y expreso quedan marcados como pendientes porque su único contenido disponible es un README mínimo; no se inventó funcionalidad ni distribución.
+
+- [Prompts](docs/PROMPTS.md) · [Registro](docs/REGISTRO.md) · [Decisiones pendientes](docs/DECISIONES-PENDIENTES.md)
+- Nuevo (20‑dic‑2026): [Trivia-H · HILVANA](https://github.com/juanfeliperico369-stack/Trivia-H).

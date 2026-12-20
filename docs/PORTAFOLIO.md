@@ -1,6 +1,6 @@
 # Inventario maestro
 
-Corte verificable: 17 de diciembre de 2026.
+Corte verificable: 17 de diciembre de 2026. Alta de HILVANA (Trivia-H): 20 de diciembre de 2026.
 
 | Proyecto | Repositorio | Web | Estado observado |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Corte verificable: 17 de diciembre de 2026.
 | Brazaletes del Poder | [Repo](https://github.com/juanfeliperico369-stack/RobloxPower) | [Original](https://juanfeliperico369-stack.github.io/RobloxPower/) / [Ánima](https://juanfeliperico369-stack.github.io/RobloxPower/anima/) | Releases v0.8.1 y anima-v1.0.0; assets observados prueba/debug o sin firmar. |
 | Doc Element | [Repo](https://github.com/juanfeliperico369-stack/doczero) | [Original](https://juanfeliperico369-stack.github.io/doczero/) / [Lab](https://juanfeliperico369-stack.github.io/doczero/lab/) | Sin GitHub Release observada; verificar página de descargas. |
 | NEXUS CAOS | [Repo](https://github.com/juanfeliperico369-stack/unonexus) | [Original](https://juanfeliperico369-stack.github.io/unonexus/) / [Eclipse](https://juanfeliperico369-stack.github.io/unonexus/eclipse/) | Sin GitHub Release observada; README menciona APK en Releases. |
+| HILVANA · Cartas para Historias (nombre provisional) | [Repo](https://github.com/juanfeliperico369-stack/Trivia-H) | [Prototipo](https://juanfeliperico369-stack.github.io/unonexus/historias/) (hoy servido desde unonexus) | F0 completa ([commit 65fc926](https://github.com/juanfeliperico369-stack/Trivia-H/commit/65fc926), 20‑dic‑2026). Sin VERSION.json. Release, Pages propias, PR e issues: no verificado (la API no está habilitada para esta sesión). |
 | UnoCero | [Repo](https://github.com/juanfeliperico369-stack/UnoCero) | Pendiente | Solo README `UnoCero`. Sin producto o build identificado. |
 | expreso | [Repo](https://github.com/juanfeliperico369-stack/expreso) | Pendiente | Solo README `expreso / coffeezero`. Sin producto o build identificado. |
 
