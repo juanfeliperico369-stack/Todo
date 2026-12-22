@@ -13,8 +13,10 @@ Este resumen organiza lo visible en los repositorios; **no es asesoría legal, c
 | RunRunZero | `AVISO-LEGAL.md`, `docs/legal/DERECHOS-DE-AUTOR.md`, `docs/legal/PATENTES.md`, evidencias |
 | RobloxPower | `LICENSE`, `NOTICE.md`, `docs/DERECHOS-DE-AUTOR.md`, `docs/PATENTES.md` |
 | doczero | `LICENSE`, `NOTICE.md`, `docs/legal/DERECHOS-DE-AUTOR.md`, `docs/legal/PROPIEDAD-INTELECTUAL-Y-PATENTES.md`, licencias de dependencias |
+| Trivia-H | `LICENSE` (todos los derechos reservados) |
 | unonexus | `LICENSE`, `docs/LICENCIAS-TERCEROS.md`, `docs/legal/` |
 | UnoCero | README mínimo; no hay expediente identificable |
+| Trivia-H (HILVANA) | `LICENSE` (todos los derechos reservados); plan DNDA y SIC en `docs/PLAN-FASES.md`, sin registro presentado |
 | expreso | README mínimo; no hay expediente identificable |
 
 Que exista un archivo con “derechos”, “registro” o “patentes” en el nombre **no demuestra** presentación, registro o concesión por una autoridad.

@@ -1,0 +1,16 @@
+# Skills externas: cada IA las instala y no se suben (docs/SKILLS-IA.md)
+.agents/skills/hallmark/
+.agents/skills/modern-web-guidance/
+.agents/skills/find-skills/
+.agents/skills/hyperframes/
+.agents/skills/game-feel/
+.agents/skills/level-design/
+.agents/skills/game-ui-ux/
+.agents/skills/camera-systems/
+.agents/skills/audio-design/
+.agents/skills/three-best-practices/
+.claude/skills/hallmark/
+.claude/skills/modern-web-guidance/
+.claude/skills/find-skills/
+.claude/skills/hyperframes/
+skills-lock.json
