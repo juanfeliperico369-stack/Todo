@@ -7,6 +7,8 @@
 > - en PR sin unir en [BicicletasUno #37](https://github.com/juanfeliperico369-stack/BicicletasUno/pull/37), [MetroZero #34](https://github.com/juanfeliperico369-stack/MetroZero/pull/34), [doczero #4](https://github.com/juanfeliperico369-stack/doczero/pull/4), [unonexus #8](https://github.com/juanfeliperico369-stack/unonexus/pull/8), [UnoCero #3](https://github.com/juanfeliperico369-stack/UnoCero/pull/3) y [expreso #3](https://github.com/juanfeliperico369-stack/expreso/pull/3);
 > - Run-City, RobloxPower y Trivia-H tienen sus propias skills.
 
+> **El catálogo completo del ecosistema** (las de Run City, El Metro, Doc Element, Brazaletes, Industry Art y Like Music), con cómo instalarlas para todos tus proyectos, está en [`SKILLS-ECOSISTEMA.md`](SKILLS-ECOSISTEMA.md).
+
 ## 1. Las propias (ya vienen en este repositorio)
 Están en `.claude/skills/` (las lee Claude Code) y en `.agents/skills/` (las leen Codex, Antigravity, Gemini CLI y Cursor). Son iguales en las dos carpetas.
 

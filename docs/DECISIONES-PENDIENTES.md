@@ -16,7 +16,7 @@
 | D5 | Registrar las obras en la DNDA, sin presentar nada como patente sin asesoría | Todos | 15‑dic | `motorcity/docs/propiedad-intelectual/02-GUIA-DNDA-Y-PROTECCION.md` y `08-RECLAMAR-DERECHOS.md` |
 | D6 | Activar la verificación en dos pasos y la protección de `main` en GitHub | Todos | 15‑dic | `SECURITY.md` de cada repositorio |
 | D7 | Confirmar que el issue #6 de Motor City (los juegos sobre un solo motor) queda reemplazado por la decisión del 15‑dic: cada juego tiene su sección | Motor City | 19‑dic | [motorcity #6](https://github.com/juanfeliperico369-stack/motorcity/issues/6) |
-| D8 | Decir qué son UnoCero y expreso: propósito, público y plataforma. Si no se usan, ¿se archivan? | UnoCero, expreso | 17‑dic | `docs/CIERRE-POR-SESION.md` |
+| D8 | UnoCero ya se sabe que es Industry Art, y expreso lo cerraste el 19‑dic. Falta decidir: (a) si UnoCero y Like‑Music pasan su trabajo a `main`, porque hoy solo vive en ramas; (b) si expreso se archiva en GitHub y se cierran sus 3 PR | Industry Art, Like Music, expreso | 22‑dic | Este documento |
 | D9 | El nombre definitivo de HILVANA, que por ahora es provisional ([RELEVO](https://github.com/juanfeliperico369-stack/Trivia-H/blob/HEAD/docs/RELEVO.md)) | HILVANA | 20‑dic | Trivia-H `docs/RELEVO.md` |
 | D10 | Trivia-H: pasar la rama por defecto a `main` (hoy es `claude/optimistic-cerf-jtnb9w`) y decidir si la web queda en su propio Pages o dentro de unonexus (`/historias/`). Hoy están las dos | HILVANA | 20‑dic | Configuración de Trivia-H en GitHub |
 | D11 | Unir o cerrar los PR de dependabot (doczero #5 y #6, unonexus #10). Suben de versión las acciones de GitHub, y las reglas piden fijarlas a un commit | Doc Element, NEXUS CAOS | 22‑dic | Esos PR |

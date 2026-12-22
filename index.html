@@ -23,7 +23,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--tinta)}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .p{background:#fffdf8;border:1px solid var(--linea);border-left:6px solid var(--verde);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:8px;animation:entra .4s both;animation-delay:calc(var(--i)*40ms)}
 .p[data-fase^="Preproducción"]{border-left-color:var(--ocre)}
-.p[data-fase^="Por definir"]{border-left-color:var(--gris)}
+.p[data-fase^="Por definir"],.p[data-fase*="cerrado"]{border-left-color:var(--gris)}
 .p[data-fase*="desactualizado"]{border-left-color:var(--vino)}
 .p header{display:flex;flex-direction:column;gap:2px}
 .p h3{margin:0;font:700 22px/1.15 ui-serif,Georgia,serif}
@@ -154,22 +154,32 @@ footer{padding:24px clamp(16px,5vw,56px);border-top:1px solid var(--linea);font-
     <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/Trivia-H/blob/HEAD/docs/RELEVO.md">RELEVO.md</a> · 2026-12-21</dd>
   </dl>
   <nav><a class="b" href="https://juanfeliperico369-stack.github.io/Trivia-H/">Web</a><a class="b r" href="https://github.com/juanfeliperico369-stack/Trivia-H">Repositorio</a></nav>
-</article></section>
-<h2>Por definir</h2><section class="g">
-<article class="p" data-fase="Por definir" style="--i:0">
-  <header><span class="v">sin versión</span><h3>UnoCero</h3></header>
-  <p class="que">Por definir: solo tiene un README.</p>
-  <p class="est">Solo tiene el commit inicial. 3 PR de documentos sin unir. Espera que el autor diga qué es.</p>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:4">
+  <header><span class="v">1.4 (versionCode 24)</span><h3>Industry Art</h3></header>
+  <p class="que">Simulador de estudio creativo entre 1700 y 2300, con dos ediciones: Original y Estudio. Vive en el repositorio UnoCero.</p>
+  <p class="est">El trabajo vive en la rama claude/determined-sagan-6nvnny, y main solo tiene el README. La web (gh-pages) está en línea. Las llaves de las dos ediciones las tiene el autor, y el gestor no comprobó las huellas. 3 PR de documentos sin unir.</p>
   <dl>
     <dt>Release</dt><dd>Sin GitHub Release</dd>
-    <dt>Relevo</dt><dd>No tiene</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/UnoCero/blob/claude/determined-sagan-6nvnny/docs/RELEVO.md">RELEVO.md (rama claude/determined-sagan-6nvnny)</a> · 2026-12-22</dd>
   </dl>
-  <nav><a class="b r" href="https://github.com/juanfeliperico369-stack/UnoCero">Repositorio</a></nav>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/UnoCero/">Original</a><a class="b" href="https://juanfeliperico369-stack.github.io/UnoCero/estudio/">Estudio</a><a class="b r" href="https://github.com/juanfeliperico369-stack/UnoCero">Repositorio</a></nav>
 </article>
-<article class="p" data-fase="Por definir" style="--i:1">
+<article class="p" data-fase="Desarrollo" style="--i:5">
+  <header><span class="v">1.5.1</span><h3>Like Music</h3></header>
+  <p class="que">Reproductor y contador de música para Android y web, que junta todas las versiones de una canción. No es un juego.</p>
+  <p class="est">El trabajo vive en la rama claude/epic-darwin-sdneeh (02bd188, 22-dic), y main solo tiene el README. Sin web (404) y sin release. Esta sesión lo lee sin la API de GitHub: no se verificaron sus PR ni sus issues.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/Todo/blob/main/.claude/skills/like-music-desarrollo/SKILL.md">skill like-music-desarrollo (en Todo)</a> · 2026-12-22</dd>
+  </dl>
+  <nav><a class="b r" href="https://github.com/juanfeliperico369-stack/Like-Music">Repositorio</a></nav>
+</article></section>
+<h2>Cerrados</h2><section class="g">
+<article class="p" data-fase="Por definir · cerrado" style="--i:0">
   <header><span class="v">sin versión</span><h3>expreso / coffeezero</h3></header>
   <p class="que">Por definir: solo tiene un README.</p>
-  <p class="est">Solo tiene el commit inicial y la web da 404. 3 PR de documentos sin unir. Espera que el autor diga qué es.</p>
+  <p class="est">Cerrado por el autor el 19-dic: otro producto salió antes. Lo anotó la sesión awesome-tesla en Todo. No se trabaja en él. 3 PR de documentos sin unir.</p>
   <dl>
     <dt>Release</dt><dd>Sin GitHub Release</dd>
     <dt>Relevo</dt><dd>No tiene</dd>

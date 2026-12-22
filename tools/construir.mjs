@@ -12,13 +12,13 @@ const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const GH = 'https://github.com/juanfeliperico369-stack/';
 const datos = JSON.parse(readFileSync(join(RAIZ, 'data/portafolio.json'), 'utf8'));
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const relevoUrl = (p) => p.relevo && `${GH}${p.repo}/blob/${p.repo === 'Trivia-H' ? 'HEAD' : 'main'}/${p.relevo[0]}`;
+const relevoUrl = (p) => p.relevo && (p.relevoUrl || `${GH}${p.repo}/blob/${p.repo === 'Trivia-H' ? 'HEAD' : 'main'}/${p.relevo[0]}`);
 
 // ---------- docs/PORTAFOLIO.md ----------
 const fila = (p) => {
   const webs = p.webs.length ? p.webs.map(([t, u]) => `[${t}](${u})`).join(' · ') : '—';
   const rel = p.release ? `[${p.release.tag}](${p.release.url}) · ${p.release.fecha} · ${p.release.firma}` : 'Sin GitHub Release';
-  const relevo = p.relevo ? `[${p.relevo[0].split('/').pop()}](${relevoUrl(p)}) (${p.relevo[1]})` : 'No tiene';
+  const relevo = p.relevo ? `[${p.relevo[0].replace(/^(?:[\w-]+\/)+/, '')}](${relevoUrl(p)}) (${p.relevo[1]})` : 'No tiene';
   return `| **${p.nombre}** · [repo](${GH}${p.repo}) | ${p.version} | ${webs} | ${rel} | ${relevo} | ${p.estado} |`;
 };
 const tabla = [
@@ -46,7 +46,7 @@ const tarjeta = (p, i) => `
   <p class="est">${esc(p.estado)}</p>
   <dl>
     <dt>Release</dt><dd>${p.release ? `<a href="${esc(p.release.url)}">${esc(p.release.tag)}</a> · ${esc(p.release.fecha)}<br><small>${esc(p.release.archivos)} · <b>${esc(p.release.firma)}</b></small>` : 'Sin GitHub Release'}</dd>
-    <dt>Relevo</dt><dd>${p.relevo ? `<a href="${esc(relevoUrl(p))}">${esc(p.relevo[0].split('/').pop())}</a> · ${esc(p.relevo[1])}` : 'No tiene'}</dd>
+    <dt>Relevo</dt><dd>${p.relevo ? `<a href="${esc(relevoUrl(p))}">${esc(p.relevo[0].replace(/^(?:[\w-]+\/)+/, ''))}</a> · ${esc(p.relevo[1])}` : 'No tiene'}</dd>
   </dl>
   <nav>${p.webs.map(([t, u]) => `<a class="b" href="${esc(u)}">${esc(t)}</a>`).join('')}<a class="b r" href="${GH}${esc(p.repo)}">Repositorio</a></nav>
 </article>`;
@@ -82,7 +82,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--tinta)}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .p{background:#fffdf8;border:1px solid var(--linea);border-left:6px solid var(--verde);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:8px;animation:entra .4s both;animation-delay:calc(var(--i)*40ms)}
 .p[data-fase^="Preproducción"]{border-left-color:var(--ocre)}
-.p[data-fase^="Por definir"]{border-left-color:var(--gris)}
+.p[data-fase^="Por definir"],.p[data-fase*="cerrado"]{border-left-color:var(--gris)}
 .p[data-fase*="desactualizado"]{border-left-color:var(--vino)}
 .p header{display:flex;flex-direction:column;gap:2px}
 .p h3{margin:0;font:700 22px/1.15 ui-serif,Georgia,serif}

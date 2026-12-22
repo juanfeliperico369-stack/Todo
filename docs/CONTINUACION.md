@@ -26,14 +26,14 @@ Trabajar en [doczero](https://github.com/juanfeliperico369-stack/doczero). Leer 
 ## NEXUS CAOS
 Trabajar en [unonexus](https://github.com/juanfeliperico369-stack/unonexus). Leer Biblia, guía, relevo y documentos legales. Verificar Release/APK antes de anunciar.
 
-## UnoCero
-Trabajar en [UnoCero](https://github.com/juanfeliperico369-stack/UnoCero). Solo existe README mínimo. No inventar producto, build o derechos. Requerir propósito, público, estado, autores y plataforma.
+## Industry Art (repositorio UnoCero)
+El trabajo está en la rama `claude/determined-sagan-6nvnny`. Leer allí `docs/RELEVO.md` y `docs/PLAN-POR-FASES.md`, o la skill `industry-art`. `main` solo tiene el README.
 
-## Trivia-H (HILVANA)
-Trabajar en [Trivia-H](https://github.com/juanfeliperico369-stack/Trivia-H). Leer `CLAUDE.md`, `docs/REGLAS-DE-TRABAJO.md`, `docs/RELEVO.md`, `docs/PLAN-FASES.md` y `docs/PROMPT-SESION.md`. La APK es de depuración hasta comprobar su firma.
+## HILVANA · Cartas para Historias (nombre provisional, repositorio Trivia-H)
+Trabajar en [Trivia-H](https://github.com/juanfeliperico369-stack/Trivia-H). Leer `CLAUDE.md`, `docs/REGLAS-DE-TRABAJO.md`, `docs/RELEVO.md` (el prompt de la sección), `docs/PLAN-FASES.md` y `docs/PROMPT-SESION.md`. Su rama por defecto no es `main` ([#4](https://github.com/juanfeliperico369-stack/Trivia-H/issues/4)). La APK es de depuración hasta que se compruebe su firma.
+
+## Like Music
+El trabajo está en la rama `claude/epic-darwin-sdneeh` del repositorio [Like-Music](https://github.com/juanfeliperico369-stack/Like-Music). Leer la skill `like-music-desarrollo`. No es un juego: es un reproductor y contador de música.
 
 ## expreso
-Trabajar en [expreso](https://github.com/juanfeliperico369-stack/expreso). Solo existe README mínimo. No asumir que sea café, app o juego. Requerir propósito, público, estado, autores y plataforma.
-
-## HILVANA · Cartas para Historias (nombre provisional)
-Trabajar en [Trivia-H](https://github.com/juanfeliperico369-stack/Trivia-H). Leer `CLAUDE.md`, `docs/REGLAS-DE-TRABAJO.md`, `docs/RELEVO.md` (el prompt de la sección) y `docs/PLAN-FASES.md` (sigue F1).
+**Cerrado por el autor el 19‑dic‑2026**: otro producto salió antes. No se trabaja en él.

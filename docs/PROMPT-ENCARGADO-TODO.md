@@ -1,3 +1,5 @@
+> **Historia (22‑dic‑2026):** el prompt vigente del gestor es [`PROMPT-GESTOR-TODO.md`](PROMPT-GESTOR-TODO.md). Este se conserva porque trae el cierre de expreso.
+
 # Prompt para la sección encargada de todos los proyectos (repositorio `Todo`)
 
 > Escrito el 19‑dic‑2026. Cópialo entero como primer mensaje de la sesión que llevará el portafolio.

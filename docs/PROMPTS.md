@@ -13,7 +13,7 @@
 
 | Sección | Prompt o relevo vigente | Fecha | Notas |
 |---|---|---|---|
-| **Gestor del portafolio** (este repositorio) | [`docs/PROMPT-GESTOR-TODO.md`](PROMPT-GESTOR-TODO.md) | 22‑dic | Con la skill `gestor-portafolio` |
+| **Gestor del portafolio** (este repositorio) | [`docs/PROMPT-GESTOR-TODO.md`](PROMPT-GESTOR-TODO.md) | 22‑dic | Con la skill `gestor-portafolio` y [`PROTOCOLO-AUTOR.md`](../PROTOCOLO-AUTOR.md). `PROMPT-ENCARGADO-TODO.md` (19‑dic) queda como historia |
 | **Motor City** (el motor; el Claude central) | [`docs/PROMPT-SECCION-MOTOR.md`](https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/PROMPT-SECCION-MOTOR.md) | 20‑dic | El motor 5 y Motor City 6 |
 | **Turno Cero** | [`docs/turno-cero/PROMPT-SECCION-TURNO-CERO.md`](https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/turno-cero/PROMPT-SECCION-TURNO-CERO.md) | 15‑dic | La T1.0 espera en [motorcity #86](https://github.com/juanfeliperico369-stack/motorcity/pull/86) |
 | **Run City** | [`docs/RELEVO-SECCION-RUN-CITY.md`](https://github.com/juanfeliperico369-stack/Run-City/blob/main/docs/RELEVO-SECCION-RUN-CITY.md) | 22‑dic | Con su biblia, `docs/BIBLIA-RUN-CITY.md` |
@@ -24,6 +24,8 @@
 | **Doc Element** | [`docs/RELEVO.md`](https://github.com/juanfeliperico369-stack/doczero/blob/main/docs/RELEVO.md) | 22‑dic | 3.5.0 |
 | **NEXUS CAOS** | [`docs/RELEVO.md`](https://github.com/juanfeliperico369-stack/unonexus/blob/main/docs/RELEVO.md) | 22‑dic | Primero `docs/REGLAS-DE-TRABAJO.md` y `docs/PLAN-FASES.md` |
 | **HILVANA** (Trivia-H) | [`docs/RELEVO.md`](https://github.com/juanfeliperico369-stack/Trivia-H/blob/HEAD/docs/RELEVO.md) | 21‑dic | También `docs/PROMPT-SESION.md`. La rama por defecto no es `main` |
-| **UnoCero** y **expreso** | No tienen | — | Esperan que el autor diga qué son (D8) |
+| **Industry Art** (UnoCero) | [`docs/RELEVO.md` en `claude/determined-sagan-6nvnny`](https://github.com/juanfeliperico369-stack/UnoCero/blob/claude/determined-sagan-6nvnny/docs/RELEVO.md) | 22‑dic | También la skill `industry-art` (en Todo). Su `main` solo tiene el README |
+| **Like Music** (Like-Music) | [skill `like-music-desarrollo`](../.claude/skills/like-music-desarrollo/SKILL.md) | 22‑dic | El trabajo está en la rama `claude/epic-darwin-sdneeh` |
+| **expreso** | No tiene | — | Cerrado por el autor (19‑dic) |
 
 **Skills y plugins para cualquier IA:** [`SKILLS-IA.md`](SKILLS-IA.md). Si el repositorio trae el motor, un solo comando lo deja todo listo: `node motor-city/motor.mjs skills --integrar --agente <tu-agente>`.

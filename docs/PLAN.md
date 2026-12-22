@@ -7,6 +7,7 @@
 |---|---|---|
 | Verificar cada repositorio sin suponer | `tools/verificar.sh` → [`VERIFICACION.md`](VERIFICACION.md), con los 12 repositorios | ✅ |
 | Integrar el trabajo de los otros gestores | Unidos Todo #1 (el prompt del gestor, el registro y las decisiones) y #2 (el alta de Trivia-H) | ✅ |
+| Unir las ramas sueltas de otras sesiones | 7 ramas unidas: el protocolo, las skills del ecosistema, Industry Art, Like Music y el cierre de expreso | ✅ |
 | Un solo lugar para los datos | `data/portafolio.json` genera la página, el inventario y el zip (`tools/construir.mjs`) | ✅ |
 | Inventario, registro, prompts y decisiones al día | `PORTAFOLIO.md`, `REGISTRO.md`, `PROMPTS.md` y `DECISIONES-PENDIENTES.md` | ✅ |
 | Skills compartidas con instrucciones por IA | El kit en `Todo` y la skill nueva `gestor-portafolio` ([`SKILLS-IA.md`](SKILLS-IA.md)) | ✅ |
