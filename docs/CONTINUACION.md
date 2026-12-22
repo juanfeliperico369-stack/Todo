@@ -29,6 +29,9 @@ Trabajar en [unonexus](https://github.com/juanfeliperico369-stack/unonexus). Lee
 ## UnoCero
 Trabajar en [UnoCero](https://github.com/juanfeliperico369-stack/UnoCero). Solo existe README mínimo. No inventar producto, build o derechos. Requerir propósito, público, estado, autores y plataforma.
 
+## Trivia-H (HILVANA)
+Trabajar en [Trivia-H](https://github.com/juanfeliperico369-stack/Trivia-H). Leer `CLAUDE.md`, `docs/REGLAS-DE-TRABAJO.md`, `docs/RELEVO.md`, `docs/PLAN-FASES.md` y `docs/PROMPT-SESION.md`. La APK es de depuración hasta comprobar su firma.
+
 ## expreso
 Trabajar en [expreso](https://github.com/juanfeliperico369-stack/expreso). Solo existe README mínimo. No asumir que sea café, app o juego. Requerir propósito, público, estado, autores y plataforma.
 
