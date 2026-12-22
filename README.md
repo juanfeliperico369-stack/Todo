@@ -16,3 +16,4 @@ Este repositorio no fusiona ni sustituye el HTML ejecutable de cada proyecto. Ca
 
 - [Prompts](docs/PROMPTS.md) · [Registro](docs/REGISTRO.md) · [Decisiones pendientes](docs/DECISIONES-PENDIENTES.md)
 - Nuevo (20‑dic‑2026): [Trivia-H · HILVANA](https://github.com/juanfeliperico369-stack/Trivia-H).
+- [Plan del gestor](docs/PLAN.md)
