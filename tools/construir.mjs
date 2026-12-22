@@ -108,7 +108,7 @@ footer{padding:24px clamp(16px,5vw,56px);border-top:1px solid var(--linea);font-
   <small>OneZero · Infinite Tree · corte ${esc(datos.corte)}</small>
   <h1>Todo</h1>
   <p>El registro central de los proyectos: qué existe y en qué versión está, qué se entregó, qué falta y qué decisiones esperan al autor. Cada juego vive en su propio repositorio, y aquí solo se enlaza.</p>
-  <div class="ley"><span><i style="background:var(--verde)"></i>En desarrollo</span><span><i style="background:var(--vino)"></i>Relevo desactualizado</span><span><i style="background:var(--ocre)"></i>Preproducción</span><span><i style="background:var(--gris)"></i>Por definir</span></div>
+  <div class="ley"><span><i style="background:var(--verde)"></i>En desarrollo</span><span><i style="background:var(--vino)"></i>Relevo desactualizado</span><span><i style="background:var(--ocre)"></i>Preproducción</span><span><i style="background:var(--gris)"></i>Por definir o cerrado</span></div>
 </header>
 <div class="docs">${docs.map(([t, u]) => `<a href="${u}">${t}</a>`).join('')}</div>
 <main>
