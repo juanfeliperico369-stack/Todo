@@ -13,6 +13,7 @@ Este resumen organiza lo visible en los repositorios; **no es asesoría legal, c
 | RunRunZero | `AVISO-LEGAL.md`, `docs/legal/DERECHOS-DE-AUTOR.md`, `docs/legal/PATENTES.md`, evidencias |
 | RobloxPower | `LICENSE`, `NOTICE.md`, `docs/DERECHOS-DE-AUTOR.md`, `docs/PATENTES.md` |
 | doczero | `LICENSE`, `NOTICE.md`, `docs/legal/DERECHOS-DE-AUTOR.md`, `docs/legal/PROPIEDAD-INTELECTUAL-Y-PATENTES.md`, licencias de dependencias |
+| Trivia-H | `LICENSE` (todos los derechos reservados) |
 | unonexus | `LICENSE`, `docs/LICENCIAS-TERCEROS.md`, `docs/legal/` |
 | UnoCero | README mínimo; no hay expediente identificable |
 | expreso | README mínimo; no hay expediente identificable |

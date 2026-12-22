@@ -31,3 +31,6 @@ Trabajar en [UnoCero](https://github.com/juanfeliperico369-stack/UnoCero). Solo 
 
 ## expreso
 Trabajar en [expreso](https://github.com/juanfeliperico369-stack/expreso). Solo existe README mínimo. No asumir que sea café, app o juego. Requerir propósito, público, estado, autores y plataforma.
+
+## HILVANA · Cartas para Historias (nombre provisional)
+Trabajar en [Trivia-H](https://github.com/juanfeliperico369-stack/Trivia-H). Leer `CLAUDE.md`, `docs/REGLAS-DE-TRABAJO.md`, `docs/RELEVO.md` (el prompt de la sección) y `docs/PLAN-FASES.md` (sigue F1).

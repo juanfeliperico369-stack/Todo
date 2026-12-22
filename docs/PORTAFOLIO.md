@@ -1,26 +1,28 @@
 # Inventario maestro
 
-Corte verificable: 17 de diciembre de 2026.
+Corte verificado: **22‑dic‑2026**, con la API de GitHub y una petición HTTP a cada web. Una APK es de depuración hasta que alguien compruebe su firma: ninguna APK de esta tabla tiene la firma comprobada.
 
-| Proyecto | Repositorio | Web | Estado observado |
-|---|---|---|---|
-| Juega EnCicla | [Repo](https://github.com/juanfeliperico369-stack/BicicletasUno) | [Web](https://juanfeliperico369-stack.github.io/BicicletasUno/) | Release v3.17.1; APKs etiquetados como debug. Demo no oficial. |
-| El Metro | [Repo](https://github.com/juanfeliperico369-stack/MetroZero) | [Web](https://juanfeliperico369-stack.github.io/MetroZero/) | Release v3.17.0; APK 3D observado. |
-| Motor City | [Repo](https://github.com/juanfeliperico369-stack/motorcity) | [Web](https://juanfeliperico369-stack.github.io/motorcity/) | Release v5.5.2; el README visible declara v4.0.0 y debe reconciliarse. |
-| Run City | [Repo](https://github.com/juanfeliperico369-stack/Run-City) | [Orbe](https://juanfeliperico369-stack.github.io/Run-City/) / [Directo](https://juanfeliperico369-stack.github.io/Run-City/directo/) | Release v0.49.0-b185032 con RunCity y RunCityDirecto. |
-| Run Scooter | [Repo](https://github.com/juanfeliperico369-stack/RunRunZero) | [Original](https://juanfeliperico369-stack.github.io/RunRunZero/) / [Orbe](https://juanfeliperico369-stack.github.io/RunRunZero/orbe/) | README declara v2.6.0; no se observó GitHub Release. |
-| Brazaletes del Poder | [Repo](https://github.com/juanfeliperico369-stack/RobloxPower) | [Original](https://juanfeliperico369-stack.github.io/RobloxPower/) / [Ánima](https://juanfeliperico369-stack.github.io/RobloxPower/anima/) | Releases v0.8.1 y anima-v1.0.0; assets observados prueba/debug o sin firmar. |
-| Doc Element | [Repo](https://github.com/juanfeliperico369-stack/doczero) | [Original](https://juanfeliperico369-stack.github.io/doczero/) / [Lab](https://juanfeliperico369-stack.github.io/doczero/lab/) | Sin GitHub Release observada; verificar página de descargas. |
-| NEXUS CAOS | [Repo](https://github.com/juanfeliperico369-stack/unonexus) | [Original](https://juanfeliperico369-stack.github.io/unonexus/) / [Eclipse](https://juanfeliperico369-stack.github.io/unonexus/eclipse/) | Sin GitHub Release observada; README menciona APK en Releases. |
-| UnoCero | [Repo](https://github.com/juanfeliperico369-stack/UnoCero) | Pendiente | Solo README `UnoCero`. Sin producto o build identificado. |
-| expreso | [Repo](https://github.com/juanfeliperico369-stack/expreso) | Pendiente | Solo README `expreso / coffeezero`. Sin producto o build identificado. |
+| Proyecto | Repo | Versión | Última release | Web | PR / issues abiertos | Último commit en main |
+|---|---|---|---|---|---|---|
+| Motor City y Turno Cero | [motorcity](https://github.com/juanfeliperico369-stack/motorcity) | 5.10.0 (VERSION.json) | [v5.10.0](https://github.com/juanfeliperico369-stack/motorcity/releases/tag/v5.10.0), 19‑dic: APK *getaway*, HTML y SHA256SUMS. Firma no verificada | [Web](https://juanfeliperico369-stack.github.io/motorcity/) ✅ | 2 PR ([#91](https://github.com/juanfeliperico369-stack/motorcity/pull/91), [#86](https://github.com/juanfeliperico369-stack/motorcity/pull/86)) · 2 issues | [7da77f7](https://github.com/juanfeliperico369-stack/motorcity/commit/7da77f7), 20‑dic |
+| Run City | [Run-City](https://github.com/juanfeliperico369-stack/Run-City) | 0.64.0 (VERSION.json) | [v0.64.0-7487752](https://github.com/juanfeliperico369-stack/Run-City/releases/tag/v0.64.0-7487752), 22‑dic: RunCity.apk y RunCityDirecto.apk con su .sha256. Firma no verificada | [Orbe](https://juanfeliperico369-stack.github.io/Run-City/) ✅ / [Directo](https://juanfeliperico369-stack.github.io/Run-City/directo/) ✅ | 0 PR · 1 issue | [7487752](https://github.com/juanfeliperico369-stack/Run-City/commit/7487752), 22‑dic |
+| Juega EnCicla y EnCicla 3D | [BicicletasUno](https://github.com/juanfeliperico369-stack/BicicletasUno) | 3.17.1 (release; no tiene VERSION.json) | [v3.17.1](https://github.com/juanfeliperico369-stack/BicicletasUno/releases/tag/v3.17.1), 16‑dic: 2 APK *debug* | [Web](https://juanfeliperico369-stack.github.io/BicicletasUno/) ✅ | 3 PR · 1 issue | [b371c81](https://github.com/juanfeliperico369-stack/BicicletasUno/commit/b371c81), 20‑dic |
+| El Metro y El Metro 3D | [MetroZero](https://github.com/juanfeliperico369-stack/MetroZero) | 3.17.0 (release; no tiene VERSION.json) | [v3.17.0](https://github.com/juanfeliperico369-stack/MetroZero/releases/tag/v3.17.0), 14‑dic: el-metro-3d.apk. Firma no verificada | [Web](https://juanfeliperico369-stack.github.io/MetroZero/) ✅ | 5 PR · 1 issue | [2ae037f](https://github.com/juanfeliperico369-stack/MetroZero/commit/2ae037f), 15‑dic: **sin movimiento desde entonces** |
+| Run Scooter | [RunRunZero](https://github.com/juanfeliperico369-stack/RunRunZero) | 2.8.0 «El reto» (README, 20‑dic) | Ninguna | [Original](https://juanfeliperico369-stack.github.io/RunRunZero/) ✅ / [Orbe](https://juanfeliperico369-stack.github.io/RunRunZero/orbe/) ✅ | 3 PR · 1 issue | [a4dcedc](https://github.com/juanfeliperico369-stack/RunRunZero/commit/a4dcedc), 20‑dic |
+| Brazaletes del Poder | [RobloxPower](https://github.com/juanfeliperico369-stack/RobloxPower) | 0.15.1 (release) | [v0.15.1](https://github.com/juanfeliperico369-stack/RobloxPower/releases/tag/v0.15.1), 22‑dic: APK *prueba-debug*, APK y AAB *sin firmar*, web.zip y SHA256SUMS | [Original](https://juanfeliperico369-stack.github.io/RobloxPower/) ✅ / [Ánima](https://juanfeliperico369-stack.github.io/RobloxPower/anima/) ✅ | 2 PR · 0 issues | [24e745a](https://github.com/juanfeliperico369-stack/RobloxPower/commit/24e745a), 22‑dic |
+| Doc Element | [doczero](https://github.com/juanfeliperico369-stack/doczero) | **No cuadra:** el README dice 3.4.0 y el commit [a807e6c](https://github.com/juanfeliperico369-stack/doczero/commit/a807e6c) habla de las descargas 3.5.0 | Ninguna en GitHub. El commit menciona una APK con firma de prueba (no verificado) | [Original](https://juanfeliperico369-stack.github.io/doczero/) ✅ / [Lab](https://juanfeliperico369-stack.github.io/doczero/lab/) ✅ | 5 PR (2 de Dependabot) · 1 issue | [a807e6c](https://github.com/juanfeliperico369-stack/doczero/commit/a807e6c), 22‑dic |
+| NEXUS CAOS | [unonexus](https://github.com/juanfeliperico369-stack/unonexus) | 2.6.0 (README) | Ninguna, aunque el README menciona una APK en Releases | [Original](https://juanfeliperico369-stack.github.io/unonexus/) ✅ / [Eclipse](https://juanfeliperico369-stack.github.io/unonexus/eclipse/) ✅ | 4 PR (1 de Dependabot) · 1 issue | [4b74839](https://github.com/juanfeliperico369-stack/unonexus/commit/4b74839), 22‑dic |
+| HILVANA · Cartas para Historias (nombre provisional) | [Trivia-H](https://github.com/juanfeliperico369-stack/Trivia-H) | 1.0.0 ([RELEVO](https://github.com/juanfeliperico369-stack/Trivia-H/blob/main/docs/RELEVO.md), 21‑dic) | Ninguna tag. Hay CI para la APK firmada; no verificado | [Web](https://juanfeliperico369-stack.github.io/Trivia-H/) ✅ (también [/unonexus/historias/](https://juanfeliperico369-stack.github.io/unonexus/historias/)) | No verificado (no hay acceso a su API) | [1253331](https://github.com/juanfeliperico369-stack/Trivia-H/commit/1253331) |
+| UnoCero | [UnoCero](https://github.com/juanfeliperico369-stack/UnoCero) | — | Ninguna | La web responde 200; su contenido no se revisó | 3 PR · 0 issues | Solo el *Initial commit*, 27‑oct |
+| expreso (coffeezero) | [expreso](https://github.com/juanfeliperico369-stack/expreso) | — | Ninguna | 404 | 3 PR · 0 issues | Solo el *Initial commit*, 3‑nov |
 
-## Material disponible en los repositorios
+## PR viejos abiertos en varios repositorios
 
-Los repositorios con contenido suficiente ya incluyen biblias, guías, bitácoras, estados, material legal, releases o HTML cuando existen. El inventario no acredita patentes concedidas ni titularidad legal: abre los documentos legales y usa asesoría competente.
+Son los mismos PR repetidos en cada repositorio. Los decide el autor o la sección de cada proyecto; el gestor no los cierra.
 
-## Documentación de continuidad creada
+- **`docs/portfolio-status-2026-12-17`** y **`ia/eon/entrega-documental-20261217`** (17‑dic): abiertos en MetroZero, RunRunZero, RobloxPower, doczero, unonexus, UnoCero y expreso.
+- **`ia/claude/kit-skills-20261220`** (20‑dic), el kit de skills para cualquier IA: abierto en BicicletasUno, MetroZero, RunRunZero, doczero, unonexus, UnoCero y expreso.
 
-- Ramas/documentación pendientes en cada repositorio con nombre `docs/portfolio-status-2026-12-17`.
-- Pull Requests abiertos en los diez repositorios; no se han fusionado ni cerrado automáticamente.
-- La documentación original de cada proyecto sigue siendo la fuente primaria.
+## Nota
+
+Este inventario no acredita patentes ni titularidad legal; para eso están los documentos legales de cada repositorio y la asesoría competente.
