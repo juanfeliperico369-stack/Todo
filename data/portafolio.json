@@ -1,0 +1,138 @@
+{
+  "corte": "2026-12-22",
+  "nota": "Fuente única del inventario. tools/construir.mjs genera con ella index.html, la tabla de docs/PORTAFOLIO.md y Todo-portafolio.zip. Lo vivo (PR, issues, web) se comprueba con tools/verificar.sh → docs/VERIFICACION.md.",
+  "proyectos": [
+    {
+      "id": "run-city", "nombre": "Run City", "familia": "Valle de Aburrá",
+      "repo": "Run-City",
+      "que": "El juego central de mundo abierto: el nuevo Run Scooter en la isla de Orbe y el Valle de Aburrá, sobre Motor City 6.",
+      "version": "0.64.0", "fuenteVersion": "VERSION.json",
+      "webs": [["Orbe", "https://juanfeliperico369-stack.github.io/Run-City/"], ["Directo", "https://juanfeliperico369-stack.github.io/Run-City/directo/"]],
+      "release": {"tag": "v0.64.0-7487752", "fecha": "2026-12-22", "url": "https://github.com/juanfeliperico369-stack/Run-City/releases/tag/v0.64.0-7487752", "archivos": "RunCity.apk y RunCityDirecto.apk, cada una con su .sha256", "firma": "depuración (firma no comprobada por el gestor)"},
+      "relevo": ["docs/RELEVO-SECCION-RUN-CITY.md", "2026-12-22"],
+      "estado": "En desarrollo activo, con una release diaria. Sin PR abiertos. Issue #47, la fase 3 del valle.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "motorcity", "nombre": "Motor City", "familia": "Valle de Aburrá",
+      "repo": "motorcity",
+      "que": "El motor propio (Motor City 5 y Motor City 6) y la casa de Turno Cero.",
+      "version": "5.10.0", "fuenteVersion": "VERSION.json",
+      "webs": [["Web", "https://juanfeliperico369-stack.github.io/motorcity/"]],
+      "release": {"tag": "v5.10.0", "fecha": "2026-12-19", "url": "https://github.com/juanfeliperico369-stack/motorcity/releases/tag/v5.10.0", "archivos": "MotorCity-getaway.apk, el HTML web, el HTML del código y SHA256SUMS.txt", "firma": "depuración (falta el secreto de la llave estable)"},
+      "relevo": ["docs/PROMPT-SECCION-MOTOR.md", "2026-12-20"],
+      "estado": "Versión reconciliada (5.10.0 en el código, el README y la release). PR #91 (el plan único) y #86 (Turno Cero T1.0) abiertos. Issues #6 y #14.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "turno-cero", "nombre": "Turno Cero", "familia": "Valle de Aburrá",
+      "repo": "motorcity",
+      "que": "El juego de carreras en Medellín. Vive en motorcity/docs/turno-cero/.",
+      "version": "sin versión jugable", "fuenteVersion": "biblia",
+      "webs": [],
+      "release": null,
+      "relevo": ["docs/turno-cero/PROMPT-SECCION-TURNO-CERO.md", "2026-12-15"],
+      "estado": "Biblia y 200 canciones escritas. La sección T1.0 está en el PR motorcity #86, sin unir. Esperan las respuestas T-1 a T-7 del autor.",
+      "fase": "Preproducción"
+    },
+    {
+      "id": "encicla", "nombre": "Juega EnCicla y EnCicla 3D", "familia": "Valle de Aburrá",
+      "repo": "BicicletasUno",
+      "que": "El juego de bicicletas por Medellín: la edición 2D vectorial y la 3D sobre el valle. Demo no oficial.",
+      "version": "3.17.1", "fuenteVersion": "README y release",
+      "webs": [["Web", "https://juanfeliperico369-stack.github.io/BicicletasUno/"]],
+      "release": {"tag": "v3.17.1", "fecha": "2026-12-16", "url": "https://github.com/juanfeliperico369-stack/BicicletasUno/releases/tag/v3.17.1", "archivos": "JuegaEnCicla-v3.17.1-debug.apk y EnCicla3D-v3.17.1-debug.apk", "firma": "depuración (así dice su nombre)"},
+      "relevo": ["docs/RELEVO-SECCION-ENCICLA.md", "2026-12-20"],
+      "estado": "Estabilizado el 20-dic. PR #37 (el kit de skills), #39 (el plan por fases) y #40 (el plan desde Run City) sin unir.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "metro", "nombre": "El Metro y El Metro 3D", "familia": "Valle de Aburrá",
+      "repo": "MetroZero",
+      "que": "El juego del Metro de Medellín: la edición 2D y la 3D. Sin afiliación oficial.",
+      "version": "3.17.0", "fuenteVersion": "release (no hay VERSION.json)",
+      "webs": [["Web", "https://juanfeliperico369-stack.github.io/MetroZero/"]],
+      "release": {"tag": "v3.17.0", "fecha": "2026-12-14", "url": "https://github.com/juanfeliperico369-stack/MetroZero/releases/tag/v3.17.0", "archivos": "el-metro-3d.apk (la APK 2D más reciente está en la v3.16.0)", "firma": "no comprobada"},
+      "relevo": ["docs/RELEVO-ECOSISTEMA-EON.md", "2026-11-29"],
+      "estado": "Es la sección más atrasada en documentos: su relevo es del 29-nov y main no cambia desde el 15-dic. Tiene 5 PR sin unir (#32 a #36). Issue #37: le falta el prompt de sección.",
+      "fase": "Desarrollo (relevo desactualizado)"
+    },
+    {
+      "id": "run-scooter", "nombre": "Run Scooter", "familia": "Valle de Aburrá",
+      "repo": "RunRunZero",
+      "que": "El juego original de patineta por la ciclovía y su Edición Orbe.",
+      "version": "2.8.0 «El reto»", "fuenteVersion": "README y relevo",
+      "webs": [["Original", "https://juanfeliperico369-stack.github.io/RunRunZero/"], ["Orbe", "https://juanfeliperico369-stack.github.io/RunRunZero/orbe/"]],
+      "release": null,
+      "relevo": ["docs/RELEVO-2026-12-20.md", "2026-12-20"],
+      "estado": "Al día: sin PR abiertos y el kit de skills unido. No tiene GitHub Release: la APK sale de la CI y de la web.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "brazaletes", "nombre": "Brazaletes del Poder", "familia": "Otros juegos",
+      "repo": "RobloxPower",
+      "que": "El juego de brazaletes (original y Ánima), pensado para web, Android y Roblox.",
+      "version": "0.15.1 · Ánima 1.7.1", "fuenteVersion": "package.json y releases",
+      "webs": [["Original", "https://juanfeliperico369-stack.github.io/RobloxPower/"], ["Ánima", "https://juanfeliperico369-stack.github.io/RobloxPower/anima/"]],
+      "release": {"tag": "v0.15.1", "fecha": "2026-12-22", "url": "https://github.com/juanfeliperico369-stack/RobloxPower/releases/tag/v0.15.1", "archivos": "APK prueba-debug, APK y AAB sin firmar, web.zip y SHA256SUMS (Ánima: anima-v1.7.1)", "firma": "prueba / sin firmar (así dice su nombre)"},
+      "relevo": ["docs/RELEVO.md", "2026-12-22"],
+      "estado": "Activo, con releases el 21 y el 22-dic. PR #2 y #3 (documentos del 17-dic) sin unir.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "doc-element", "nombre": "Doc Element", "familia": "Otros juegos",
+      "repo": "doczero",
+      "que": "Juego educativo de ciencias, con su Lab para docentes.",
+      "version": "3.5.0", "fuenteVersion": "página de descargas (el README dice 3.4.0)",
+      "webs": [["Original", "https://juanfeliperico369-stack.github.io/doczero/"], ["Lab", "https://juanfeliperico369-stack.github.io/doczero/lab/"], ["Descargas", "https://juanfeliperico369-stack.github.io/doczero/descargas/"]],
+      "release": null,
+      "relevo": ["docs/RELEVO.md", "2026-12-22"],
+      "estado": "Activo. La APK tiene firma de prueba y se descarga de la web, sin GitHub Release. Issue #7: la versión no cuadra. 5 PR sin unir: #2 a #4 son documentos y #5 y #6 son de dependabot.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "nexus", "nombre": "NEXUS CAOS", "familia": "Otros juegos",
+      "repo": "unonexus",
+      "que": "Juego de cartas, con la edición Eclipse. Desde la 2.6.0 está en español, inglés y portugués.",
+      "version": "2.6.0 «Tres idiomas»", "fuenteVersion": "package.json",
+      "webs": [["Original", "https://juanfeliperico369-stack.github.io/unonexus/"], ["Eclipse", "https://juanfeliperico369-stack.github.io/unonexus/eclipse/"], ["Descargas", "https://juanfeliperico369-stack.github.io/unonexus/descargas/"]],
+      "release": null,
+      "relevo": ["docs/RELEVO.md", "2026-12-22"],
+      "estado": "Activo. No tiene GitHub Release. Issue #18: el README habla de una APK en Releases. 4 PR sin unir (#2, #3, #8 y #10).",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "hilvana", "nombre": "HILVANA (nombre provisional)", "familia": "Otros juegos",
+      "repo": "Trivia-H",
+      "que": "Juego de cartas para contar historias: personajes, objetos y lugares, más papelitos de propósito.",
+      "version": "1.0.0", "fuenteVersion": "relevo",
+      "webs": [["Web", "https://juanfeliperico369-stack.github.io/Trivia-H/"]],
+      "release": null,
+      "relevo": ["docs/RELEVO.md", "2026-12-21"],
+      "estado": "La F1 está casi completa y la APK está firmada con la llave del titular. La huella está en su relevo, pero el gestor no la comprobó. La rama por defecto no es main.",
+      "fase": "Desarrollo"
+    },
+    {
+      "id": "unocero", "nombre": "UnoCero", "familia": "Por definir",
+      "repo": "UnoCero",
+      "que": "Por definir: solo tiene un README.",
+      "version": "sin versión", "fuenteVersion": "—",
+      "webs": [],
+      "release": null,
+      "relevo": null,
+      "estado": "Solo tiene el commit inicial. 3 PR de documentos sin unir. Espera que el autor diga qué es.",
+      "fase": "Por definir"
+    },
+    {
+      "id": "expreso", "nombre": "expreso / coffeezero", "familia": "Por definir",
+      "repo": "expreso",
+      "que": "Por definir: solo tiene un README.",
+      "version": "sin versión", "fuenteVersion": "—",
+      "webs": [],
+      "release": null,
+      "relevo": null,
+      "estado": "Solo tiene el commit inicial y la web da 404. 3 PR de documentos sin unir. Espera que el autor diga qué es.",
+      "fase": "Por definir"
+    }
+  ]
+}

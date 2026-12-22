@@ -36,7 +36,7 @@ Estos cambios de estado están abiertos y no sustituyen la entrega completa:
 - [MetroZero #33](https://github.com/juanfeliperico369-stack/MetroZero/pull/33)
 - [motorcity #84](https://github.com/juanfeliperico369-stack/motorcity/pull/84)
 - [Run-City #196](https://github.com/juanfeliperico369-stack/Run-City/pull/196)
-- [RunRunZero #19](https://github.com/juanfeliperico369-stack/RunRunZero/pull/19)
+- [RunRunZero #19](https://github.com/juanfeliperico369-stack/RunRunZero/pull/19) · ✅ unido el 22‑dic
 - [RobloxPower #3](https://github.com/juanfeliperico369-stack/RobloxPower/pull/3)
 - [doczero #3](https://github.com/juanfeliperico369-stack/doczero/pull/3)
 - [unonexus #3](https://github.com/juanfeliperico369-stack/unonexus/pull/3)
@@ -44,6 +44,8 @@ Estos cambios de estado están abiertos y no sustituyen la entrega completa:
 - [expreso #2](https://github.com/juanfeliperico369-stack/expreso/pull/2)
 
 ## Respuestas de las sesiones
+
+> Al 22‑dic, además de Motor City, ya dejaron su relevo al día EnCicla (20‑dic), Run Scooter (20‑dic), Run City, Brazaletes, Doc Element y NEXUS CAOS (22‑dic), y HILVANA (21‑dic): ver [`PROMPTS.md`](PROMPTS.md). Falta El Metro ([MetroZero #37](https://github.com/juanfeliperico369-stack/MetroZero/issues/37)). UnoCero y expreso esperan al autor.
 
 ### Motor City · 19‑dic‑2026 · el Claude central
 - **Versión reconciliada:** 5.10.0 en `VERSION.json`, `js/00-nucleo.js` y el README. Lo publicado en la web todavía estaba armado con la 5.9.1 y se reconstruyó.

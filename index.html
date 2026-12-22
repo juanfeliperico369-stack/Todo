@@ -1,92 +1,182 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es-CO">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>Todo | Portafolio OneZero</title>
-  <style>
-    :root { --ink:#edf3ff; --muted:#aebbd0; --panel:#182235; --line:#30405a; --accent:#78d0ba; --bg:#0d1420; }
-    * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:radial-gradient(circle at top,#1b2940 0,var(--bg) 55%); }
-    main { width:min(1120px,calc(100% - 32px)); margin:auto; padding:42px 0 64px; }
-    header { margin-bottom:28px; }
-    h1 { margin:0 0 8px; font-size:clamp(32px,7vw,62px); line-height:1; }
-    h2 { font-size:18px; margin:0 0 6px; }
-    p { margin:8px 0; color:var(--muted); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
-    article { min-height:210px; display:flex; flex-direction:column; padding:18px; border:1px solid var(--line); border-radius:16px; background:linear-gradient(145deg,var(--panel),#111827); }
-    article.pending { border-style:dashed; }
-    .status { margin:0 0 12px; color:var(--accent); font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
-    .actions { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; }
-    a { color:var(--ink); text-decoration:none; }
-    .actions a { padding:9px 12px; border:1px solid var(--line); border-radius:999px; font-weight:760; }
-    .actions a:first-child { background:var(--accent); color:#091510; border-color:var(--accent); }
-    footer { margin-top:28px; border-top:1px solid var(--line); padding-top:18px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Todo · el portafolio de OneZero</title>
+<meta name="description" content="El registro central de los proyectos de OneZero / Infinite Tree: versiones, entregas, relevos y decisiones.">
+<style>
+:root{--papel:#f3efe6;--tinta:#1d1b18;--gris:#6b655b;--linea:#d9d1c1;--verde:#2f7d4f;--ocre:#c8892b;--vino:#8e3b46;--azul:#2c5d8a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.5 ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif}
+a{color:var(--azul)}
+.cab{padding:clamp(24px,6vw,64px) clamp(16px,5vw,56px) 24px;border-bottom:3px solid var(--tinta);display:grid;gap:12px}
+.cab small{letter-spacing:.18em;text-transform:uppercase;color:var(--gris);font-weight:600}
+.cab h1{margin:0;font:800 clamp(40px,9vw,96px)/.9 ui-serif,Georgia,serif;letter-spacing:-.03em}
+.cab p{margin:0;max-width:62ch;color:var(--gris)}
+.docs{display:flex;flex-wrap:wrap;gap:8px;padding:16px clamp(16px,5vw,56px);border-bottom:1px solid var(--linea)}
+.docs a{padding:8px 12px;min-height:44px;display:inline-flex;align-items:center;border:1px solid var(--tinta);border-radius:999px;text-decoration:none;color:var(--tinta);font-weight:600;font-size:14px}
+.docs a:hover{background:var(--tinta);color:var(--papel)}
+main{padding:8px clamp(16px,5vw,56px) 48px}
+h2{font:700 13px/1 ui-sans-serif,system-ui;letter-spacing:.2em;text-transform:uppercase;margin:36px 0 14px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--tinta)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.p{background:#fffdf8;border:1px solid var(--linea);border-left:6px solid var(--verde);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:8px;animation:entra .4s both;animation-delay:calc(var(--i)*40ms)}
+.p[data-fase^="Preproducción"]{border-left-color:var(--ocre)}
+.p[data-fase^="Por definir"]{border-left-color:var(--gris)}
+.p[data-fase*="desactualizado"]{border-left-color:var(--vino)}
+.p header{display:flex;flex-direction:column;gap:2px}
+.p h3{margin:0;font:700 22px/1.15 ui-serif,Georgia,serif}
+.v{font:600 12px/1 ui-monospace,Menlo,monospace;color:var(--gris)}
+.que{margin:0;color:var(--gris);font-size:14px}
+.est{margin:0;font-size:14px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px}
+dt{font-weight:700;color:var(--gris)}dd{margin:0}
+small{color:var(--gris)}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.b{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;background:var(--tinta);color:var(--papel);text-decoration:none;border-radius:4px;font-weight:600;font-size:14px}
+.b.r{background:transparent;color:var(--tinta);border:1px solid var(--tinta)}
+.ley{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--gris);margin-top:16px}
+.ley i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+footer{padding:24px clamp(16px,5vw,56px);border-top:1px solid var(--linea);font-size:13px;color:var(--gris)}
+@keyframes entra{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}
+@media (prefers-color-scheme:dark){:root{--papel:#171614;--tinta:#efe9dc;--gris:#a59d8f;--linea:#3a3630;--azul:#8fb8e0}.p{background:#201e1b}}
+</style>
 </head>
 <body>
+<header class="cab">
+  <small>OneZero · Infinite Tree · corte 2026-12-22</small>
+  <h1>Todo</h1>
+  <p>El registro central de los proyectos: qué existe y en qué versión está, qué se entregó, qué falta y qué decisiones esperan al autor. Cada juego vive en su propio repositorio, y aquí solo se enlaza.</p>
+  <div class="ley"><span><i style="background:var(--verde)"></i>En desarrollo</span><span><i style="background:var(--vino)"></i>Relevo desactualizado</span><span><i style="background:var(--ocre)"></i>Preproducción</span><span><i style="background:var(--gris)"></i>Por definir</span></div>
+</header>
+<div class="docs"><a href="docs/PLAN.md">Plan vivo</a><a href="docs/PORTAFOLIO.md">Inventario</a><a href="docs/VERIFICACION.md">Verificación</a><a href="docs/REGISTRO.md">Registro</a><a href="docs/DECISIONES-PENDIENTES.md">Decisiones pendientes</a><a href="docs/PROMPTS.md">Prompts</a><a href="docs/SKILLS-IA.md">Skills para cualquier IA</a><a href="docs/CIERRE-POR-SESION.md">Encargo de cierre</a><a href="docs/DERECHOS-Y-PATENTES.md">Derechos</a><a href="docs/IDEAS-Y-LANZAMIENTO.md">Lanzamiento</a><a href="docs/PROYECCION.md">Proyección (simulada)</a><a href="Todo-portafolio.zip">Paquete .zip</a></div>
 <main>
-  <header>
-    <h1>Todo</h1>
-    <p>Índice público de los proyectos OneZero / Infinite Tree. Cada juego mantiene su propia web y su propio repositorio.</p>
-  </header>
-  <section class="grid" aria-label="Proyectos">
-    <article>
-      <div class="status">Web y release disponibles</div><h2>Juega EnCicla</h2>
-      <p>Demo arcade offline sobre bicicletas públicas. Demo no oficial; mapa y datos aproximados.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/BicicletasUno/">Abrir web</a><a href="https://github.com/juanfeliperico369-stack/BicicletasUno">Repositorio</a><a href="https://github.com/juanfeliperico369-stack/BicicletasUno/releases/download/v3.17.1/JuegaEnCicla-v3.17.1-debug.apk">APK debug</a></div>
-    </article>
-    <article>
-      <div class="status">Web y release disponibles</div><h2>El Metro</h2>
-      <p>Simulación offline del Valle de Aburrá y sus sistemas de transporte.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/MetroZero/">Abrir web</a><a href="https://github.com/juanfeliperico369-stack/MetroZero">Repositorio</a><a href="https://github.com/juanfeliperico369-stack/MetroZero/releases/download/v3.17.0/el-metro-3d.apk">APK 3D</a></div>
-    </article>
-    <article>
-      <div class="status">5.10.0 · reconciliado el 19‑dic</div><h2>Motor City</h2>
-      <p>Motor de mundo abierto (Motor City 5 y Motor City 6) y la demo de Turno Cero. Qué juego usa qué motor y qué se entrega: <a href="https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/ESTADO-Y-DISTRIBUCION.md">estado y distribución</a>.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/motorcity/">Abrir web</a><a href="https://github.com/juanfeliperico369-stack/motorcity">Repositorio</a><a href="https://github.com/juanfeliperico369-stack/motorcity/releases/tag/v5.10.0">Release v5.10.0</a></div>
-    </article>
-    <article>
-      <div class="status">Dos ediciones</div><h2>Run City</h2>
-      <p>Juego central de mundo abierto con ediciones Orbe y Directo.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/Run-City/">Orbe</a><a href="https://juanfeliperico369-stack.github.io/Run-City/directo/">Directo</a><a href="https://github.com/juanfeliperico369-stack/Run-City/releases/download/v0.49.0-b185032/RunCity.apk">APK</a><a href="https://github.com/juanfeliperico369-stack/Run-City">Repositorio</a></div>
-    </article>
-    <article>
-      <div class="status">Dos ediciones</div><h2>Run Scooter</h2>
-      <p>Corredor 3D sin fin con Original y Orbe. Sin Release GitHub observada.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/RunRunZero/">Original</a><a href="https://juanfeliperico369-stack.github.io/RunRunZero/orbe/">Orbe</a><a href="https://juanfeliperico369-stack.github.io/RunRunZero/RunScooter.apk">APK</a><a href="https://github.com/juanfeliperico369-stack/RunRunZero">Repositorio</a></div>
-    </article>
-    <article>
-      <div class="status">Dos releases Android observadas</div><h2>Brazaletes del Poder</h2>
-      <p>RPG web y Roblox: Original y Ánima. Los assets consultados son prueba/debug o sin firmar.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/RobloxPower/">Original</a><a href="https://juanfeliperico369-stack.github.io/RobloxPower/anima/">Ánima</a><a href="https://github.com/juanfeliperico369-stack/RobloxPower/releases/download/v0.8.1/brazaletes-del-poder-v0.8.1-prueba-debug.apk">APK prueba</a><a href="https://github.com/juanfeliperico369-stack/RobloxPower">Repositorio</a></div>
-    </article>
-    <article>
-      <div class="status">Sin Release GitHub observada</div><h2>Doc Element</h2>
-      <p>Juego educativo arcade de química con Original y Lab.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/doczero/">Original</a><a href="https://juanfeliperico369-stack.github.io/doczero/lab/">Lab</a><a href="https://github.com/juanfeliperico369-stack/doczero">Repositorio</a></div>
-    </article>
-    <article>
-      <div class="status">Sin Release GitHub observada</div><h2>NEXUS CAOS</h2>
-      <p>Juego de cartas elementales con Original y Eclipse.</p>
-      <div class="actions"><a href="https://juanfeliperico369-stack.github.io/unonexus/">Original</a><a href="https://juanfeliperico369-stack.github.io/unonexus/eclipse/">Eclipse</a><a href="https://github.com/juanfeliperico369-stack/unonexus">Repositorio</a></div>
-    </article>
-    <article class="pending">
-      <div class="status">Contexto insuficiente</div><h2>UnoCero</h2>
-      <p>Solo hay README: no afirmar producto, build, derechos o lanzamiento sin más contexto.</p>
-      <div class="actions"><a href="https://github.com/juanfeliperico369-stack/UnoCero">Repositorio</a></div>
-    </article>
-    <article class="pending">
-      <div class="status">Contexto insuficiente</div><h2>expreso / coffeezero</h2>
-      <p>Solo hay README mínimo: no afirmar app, juego, marca, build o lanzamiento sin más contexto.</p>
-      <div class="actions"><a href="https://github.com/juanfeliperico369-stack/expreso">Repositorio</a></div>
-    </article>
-  </section>
-  <footer>
-    <p><strong>Estado:</strong> corte verificable al 17 de diciembre de 2026. Los enlaces de GitHub Pages deben comprobarse desde el dispositivo final.</p>
-    <p><a href="docs/PORTAFOLIO.md">Inventario y documentación</a> · <a href="docs/CIERRE-POR-SESION.md">Tareas para las sesiones originales</a> · <a href="docs/IDEAS-Y-LANZAMIENTO.md">Ideas y lanzamiento</a> · <a href="docs/DERECHOS-Y-PATENTES.md">Derechos y patentes</a> · <a href="docs/PROYECCION.md">Proyección económica</a> · <a href="docs/CONTINUACION.md">Contexto para otra IA</a> · <a href="docs/PROMPT-GESTOR-TODO.md">Prompt del gestor</a> · <a href="docs/PROMPTS.md">Prompts de cada sección</a> · <a href="docs/REGISTRO.md">Registro de trabajos</a> · <a href="docs/DECISIONES-PENDIENTES.md">Decisiones pendientes</a></p>
-  </footer>
+<h2>Valle de Aburrá</h2><section class="g">
+<article class="p" data-fase="Desarrollo" style="--i:0">
+  <header><span class="v">0.64.0</span><h3>Run City</h3></header>
+  <p class="que">El juego central de mundo abierto: el nuevo Run Scooter en la isla de Orbe y el Valle de Aburrá, sobre Motor City 6.</p>
+  <p class="est">En desarrollo activo, con una release diaria. Sin PR abiertos. Issue #47, la fase 3 del valle.</p>
+  <dl>
+    <dt>Release</dt><dd><a href="https://github.com/juanfeliperico369-stack/Run-City/releases/tag/v0.64.0-7487752">v0.64.0-7487752</a> · 2026-12-22<br><small>RunCity.apk y RunCityDirecto.apk, cada una con su .sha256 · <b>depuración (firma no comprobada por el gestor)</b></small></dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/Run-City/blob/main/docs/RELEVO-SECCION-RUN-CITY.md">RELEVO-SECCION-RUN-CITY.md</a> · 2026-12-22</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/Run-City/">Orbe</a><a class="b" href="https://juanfeliperico369-stack.github.io/Run-City/directo/">Directo</a><a class="b r" href="https://github.com/juanfeliperico369-stack/Run-City">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:1">
+  <header><span class="v">5.10.0</span><h3>Motor City</h3></header>
+  <p class="que">El motor propio (Motor City 5 y Motor City 6) y la casa de Turno Cero.</p>
+  <p class="est">Versión reconciliada (5.10.0 en el código, el README y la release). PR #91 (el plan único) y #86 (Turno Cero T1.0) abiertos. Issues #6 y #14.</p>
+  <dl>
+    <dt>Release</dt><dd><a href="https://github.com/juanfeliperico369-stack/motorcity/releases/tag/v5.10.0">v5.10.0</a> · 2026-12-19<br><small>MotorCity-getaway.apk, el HTML web, el HTML del código y SHA256SUMS.txt · <b>depuración (falta el secreto de la llave estable)</b></small></dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/PROMPT-SECCION-MOTOR.md">PROMPT-SECCION-MOTOR.md</a> · 2026-12-20</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/motorcity/">Web</a><a class="b r" href="https://github.com/juanfeliperico369-stack/motorcity">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Preproducción" style="--i:2">
+  <header><span class="v">sin versión jugable</span><h3>Turno Cero</h3></header>
+  <p class="que">El juego de carreras en Medellín. Vive en motorcity/docs/turno-cero/.</p>
+  <p class="est">Biblia y 200 canciones escritas. La sección T1.0 está en el PR motorcity #86, sin unir. Esperan las respuestas T-1 a T-7 del autor.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/motorcity/blob/main/docs/turno-cero/PROMPT-SECCION-TURNO-CERO.md">PROMPT-SECCION-TURNO-CERO.md</a> · 2026-12-15</dd>
+  </dl>
+  <nav><a class="b r" href="https://github.com/juanfeliperico369-stack/motorcity">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:3">
+  <header><span class="v">3.17.1</span><h3>Juega EnCicla y EnCicla 3D</h3></header>
+  <p class="que">El juego de bicicletas por Medellín: la edición 2D vectorial y la 3D sobre el valle. Demo no oficial.</p>
+  <p class="est">Estabilizado el 20-dic. PR #37 (el kit de skills), #39 (el plan por fases) y #40 (el plan desde Run City) sin unir.</p>
+  <dl>
+    <dt>Release</dt><dd><a href="https://github.com/juanfeliperico369-stack/BicicletasUno/releases/tag/v3.17.1">v3.17.1</a> · 2026-12-16<br><small>JuegaEnCicla-v3.17.1-debug.apk y EnCicla3D-v3.17.1-debug.apk · <b>depuración (así dice su nombre)</b></small></dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/BicicletasUno/blob/main/docs/RELEVO-SECCION-ENCICLA.md">RELEVO-SECCION-ENCICLA.md</a> · 2026-12-20</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/BicicletasUno/">Web</a><a class="b r" href="https://github.com/juanfeliperico369-stack/BicicletasUno">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo (relevo desactualizado)" style="--i:4">
+  <header><span class="v">3.17.0</span><h3>El Metro y El Metro 3D</h3></header>
+  <p class="que">El juego del Metro de Medellín: la edición 2D y la 3D. Sin afiliación oficial.</p>
+  <p class="est">Es la sección más atrasada en documentos: su relevo es del 29-nov y main no cambia desde el 15-dic. Tiene 5 PR sin unir (#32 a #36). Issue #37: le falta el prompt de sección.</p>
+  <dl>
+    <dt>Release</dt><dd><a href="https://github.com/juanfeliperico369-stack/MetroZero/releases/tag/v3.17.0">v3.17.0</a> · 2026-12-14<br><small>el-metro-3d.apk (la APK 2D más reciente está en la v3.16.0) · <b>no comprobada</b></small></dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/MetroZero/blob/main/docs/RELEVO-ECOSISTEMA-EON.md">RELEVO-ECOSISTEMA-EON.md</a> · 2026-11-29</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/MetroZero/">Web</a><a class="b r" href="https://github.com/juanfeliperico369-stack/MetroZero">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:5">
+  <header><span class="v">2.8.0 «El reto»</span><h3>Run Scooter</h3></header>
+  <p class="que">El juego original de patineta por la ciclovía y su Edición Orbe.</p>
+  <p class="est">Al día: sin PR abiertos y el kit de skills unido. No tiene GitHub Release: la APK sale de la CI y de la web.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/RunRunZero/blob/main/docs/RELEVO-2026-12-20.md">RELEVO-2026-12-20.md</a> · 2026-12-20</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/RunRunZero/">Original</a><a class="b" href="https://juanfeliperico369-stack.github.io/RunRunZero/orbe/">Orbe</a><a class="b r" href="https://github.com/juanfeliperico369-stack/RunRunZero">Repositorio</a></nav>
+</article></section>
+<h2>Otros juegos</h2><section class="g">
+<article class="p" data-fase="Desarrollo" style="--i:0">
+  <header><span class="v">0.15.1 · Ánima 1.7.1</span><h3>Brazaletes del Poder</h3></header>
+  <p class="que">El juego de brazaletes (original y Ánima), pensado para web, Android y Roblox.</p>
+  <p class="est">Activo, con releases el 21 y el 22-dic. PR #2 y #3 (documentos del 17-dic) sin unir.</p>
+  <dl>
+    <dt>Release</dt><dd><a href="https://github.com/juanfeliperico369-stack/RobloxPower/releases/tag/v0.15.1">v0.15.1</a> · 2026-12-22<br><small>APK prueba-debug, APK y AAB sin firmar, web.zip y SHA256SUMS (Ánima: anima-v1.7.1) · <b>prueba / sin firmar (así dice su nombre)</b></small></dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/RobloxPower/blob/main/docs/RELEVO.md">RELEVO.md</a> · 2026-12-22</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/RobloxPower/">Original</a><a class="b" href="https://juanfeliperico369-stack.github.io/RobloxPower/anima/">Ánima</a><a class="b r" href="https://github.com/juanfeliperico369-stack/RobloxPower">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:1">
+  <header><span class="v">3.5.0</span><h3>Doc Element</h3></header>
+  <p class="que">Juego educativo de ciencias, con su Lab para docentes.</p>
+  <p class="est">Activo. La APK tiene firma de prueba y se descarga de la web, sin GitHub Release. Issue #7: la versión no cuadra. 5 PR sin unir: #2 a #4 son documentos y #5 y #6 son de dependabot.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/doczero/blob/main/docs/RELEVO.md">RELEVO.md</a> · 2026-12-22</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/doczero/">Original</a><a class="b" href="https://juanfeliperico369-stack.github.io/doczero/lab/">Lab</a><a class="b" href="https://juanfeliperico369-stack.github.io/doczero/descargas/">Descargas</a><a class="b r" href="https://github.com/juanfeliperico369-stack/doczero">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:2">
+  <header><span class="v">2.6.0 «Tres idiomas»</span><h3>NEXUS CAOS</h3></header>
+  <p class="que">Juego de cartas, con la edición Eclipse. Desde la 2.6.0 está en español, inglés y portugués.</p>
+  <p class="est">Activo. No tiene GitHub Release. Issue #18: el README habla de una APK en Releases. 4 PR sin unir (#2, #3, #8 y #10).</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/unonexus/blob/main/docs/RELEVO.md">RELEVO.md</a> · 2026-12-22</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/unonexus/">Original</a><a class="b" href="https://juanfeliperico369-stack.github.io/unonexus/eclipse/">Eclipse</a><a class="b" href="https://juanfeliperico369-stack.github.io/unonexus/descargas/">Descargas</a><a class="b r" href="https://github.com/juanfeliperico369-stack/unonexus">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Desarrollo" style="--i:3">
+  <header><span class="v">1.0.0</span><h3>HILVANA (nombre provisional)</h3></header>
+  <p class="que">Juego de cartas para contar historias: personajes, objetos y lugares, más papelitos de propósito.</p>
+  <p class="est">La F1 está casi completa y la APK está firmada con la llave del titular. La huella está en su relevo, pero el gestor no la comprobó. La rama por defecto no es main.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd><a href="https://github.com/juanfeliperico369-stack/Trivia-H/blob/HEAD/docs/RELEVO.md">RELEVO.md</a> · 2026-12-21</dd>
+  </dl>
+  <nav><a class="b" href="https://juanfeliperico369-stack.github.io/Trivia-H/">Web</a><a class="b r" href="https://github.com/juanfeliperico369-stack/Trivia-H">Repositorio</a></nav>
+</article></section>
+<h2>Por definir</h2><section class="g">
+<article class="p" data-fase="Por definir" style="--i:0">
+  <header><span class="v">sin versión</span><h3>UnoCero</h3></header>
+  <p class="que">Por definir: solo tiene un README.</p>
+  <p class="est">Solo tiene el commit inicial. 3 PR de documentos sin unir. Espera que el autor diga qué es.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd>No tiene</dd>
+  </dl>
+  <nav><a class="b r" href="https://github.com/juanfeliperico369-stack/UnoCero">Repositorio</a></nav>
+</article>
+<article class="p" data-fase="Por definir" style="--i:1">
+  <header><span class="v">sin versión</span><h3>expreso / coffeezero</h3></header>
+  <p class="que">Por definir: solo tiene un README.</p>
+  <p class="est">Solo tiene el commit inicial y la web da 404. 3 PR de documentos sin unir. Espera que el autor diga qué es.</p>
+  <dl>
+    <dt>Release</dt><dd>Sin GitHub Release</dd>
+    <dt>Relevo</dt><dd>No tiene</dd>
+  </dl>
+  <nav><a class="b r" href="https://github.com/juanfeliperico369-stack/expreso">Repositorio</a></nav>
+</article></section>
 </main>
+<footer>Una APK es de depuración hasta que alguien compruebe su firma. Ningún registro, patente o titularidad se da por hecho sin el documento oficial. Las cifras de mercado son simulaciones. Generado con <code>node tools/construir.mjs</code>.</footer>
 </body>
 </html>

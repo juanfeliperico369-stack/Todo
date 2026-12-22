@@ -1,19 +1,17 @@
 # Todo
 
-Índice público del portafolio OneZero / Infinite Tree.
+El registro central del portafolio de OneZero / Infinite Tree: qué existe y en qué versión está, qué se entregó, qué falta y qué decisiones esperan al autor. Cada juego vive en su propio repositorio; aquí solo se enlaza.
 
-- **Abrir el índice:** [`index.html`](index.html)
-- **Si GitHub Pages está activado:** `https://juanfeliperico369-stack.github.io/Todo/`
-- **Inventario maestro:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md)
-- **El prompt del gestor de todos los proyectos:** [`docs/PROMPT-GESTOR-TODO.md`](docs/PROMPT-GESTOR-TODO.md)
-- **El prompt de cada sección:** [`docs/PROMPTS.md`](docs/PROMPTS.md)
-- **Registro de trabajos:** [`docs/REGISTRO.md`](docs/REGISTRO.md)
-- **Decisiones que esperan al autor:** [`docs/DECISIONES-PENDIENTES.md`](docs/DECISIONES-PENDIENTES.md)
-- **Prompts y contexto de continuación:** [`docs/CONTINUACION.md`](docs/CONTINUACION.md)
-- **Encargo de cierre para las sesiones originales:** [`docs/CIERRE-POR-SESION.md`](docs/CIERRE-POR-SESION.md)
-- **Derechos y patentes (guía preliminar):** [`docs/DERECHOS-Y-PATENTES.md`](docs/DERECHOS-Y-PATENTES.md)
-- **Ideas y plan de lanzamiento:** [`docs/IDEAS-Y-LANZAMIENTO.md`](docs/IDEAS-Y-LANZAMIENTO.md)
-- **Proyección económica preliminar:** [`docs/PROYECCION.md`](docs/PROYECCION.md)
-- **Paquete documental:** [`Todo-portafolio.zip`](Todo-portafolio.zip)
+- **La página:** [`index.html`](index.html), publicada en https://juanfeliperico369-stack.github.io/Todo/
+- **El plan vivo, con los estados:** [`docs/PLAN.md`](docs/PLAN.md)
+- **El inventario:** [`docs/PORTAFOLIO.md`](docs/PORTAFOLIO.md) · **lo vivo** (PR, issues y web): [`docs/VERIFICACION.md`](docs/VERIFICACION.md)
+- [Registro](docs/REGISTRO.md) · [Decisiones pendientes](docs/DECISIONES-PENDIENTES.md) · [Prompts de cada sección](docs/PROMPTS.md) · [Prompt del gestor](docs/PROMPT-GESTOR-TODO.md)
+- [Skills y plugins para cualquier IA](docs/SKILLS-IA.md) · [Encargo de cierre](docs/CIERRE-POR-SESION.md) · [Continuación](docs/CONTINUACION.md)
+- [Derechos y patentes (guía preliminar)](docs/DERECHOS-Y-PATENTES.md) · [Ideas y lanzamiento](docs/IDEAS-Y-LANZAMIENTO.md) · [Proyección (simulada)](docs/PROYECCION.md)
+- **El paquete:** [`Todo-portafolio.zip`](Todo-portafolio.zip)
 
-Este repositorio no fusiona ni sustituye el HTML ejecutable de cada proyecto. Cada juego conserva su propio repositorio, build y páginas web. UnoCero y expreso quedan marcados como pendientes porque su único contenido disponible es un README mínimo; no se inventó funcionalidad ni distribución.
+## Comandos
+- `bash tools/verificar.sh`: el estado vivo de los 12 repositorios (necesita `gh`).
+- `node tools/construir.mjs`: la página, el inventario y el zip, desde `data/portafolio.json`.
+
+Cualquier IA que llegue como gestor lee primero [`docs/PROMPT-GESTOR-TODO.md`](docs/PROMPT-GESTOR-TODO.md) y la skill `gestor-portafolio` (en `.claude/skills/` y `.agents/skills/`).
