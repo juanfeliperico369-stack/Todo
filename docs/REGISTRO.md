@@ -13,3 +13,12 @@ Una línea por trabajo: fecha · proyecto · quién · qué · enlace.
 - 2026-12-22 · Doc Element · su sección · descargas 3.5.0 y relevo · [a807e6c](https://github.com/juanfeliperico369-stack/doczero/commit/a807e6c)
 - 2026-12-22 · NEXUS CAOS · su sección · PR #17 unido · [4b74839](https://github.com/juanfeliperico369-stack/unonexus/commit/4b74839)
 - 2026-12-22 · Todo · gestor · F1 y F2: inventario verificado, prompts y decisiones · esta rama
+- 2026-12-22 · todas las secciones · Fase 0 «Estabilizar»: skill común plan-vivo-y-relevo y protocolo del autor en cada repositorio · [Run-City](https://github.com/juanfeliperico369-stack/Run-City/commits/main)
+- 2026-12-22 · Motor City · su sección · motor 6.1.0 y 6.2.0 · [commits](https://github.com/juanfeliperico369-stack/motorcity/commits/main)
+- 2026-12-22 · EnCicla · su sección · 3.19.0 · [v3.19.0](https://github.com/juanfeliperico369-stack/BicicletasUno/releases/tag/v3.19.0)
+- 2026-12-22 · El Metro · su sección · 3.18.0 en main · [commits](https://github.com/juanfeliperico369-stack/MetroZero/commits/main)
+- 2026-12-22 · Run Scooter · su sección · 2.9.0 «La hora de Orbe» · [commits](https://github.com/juanfeliperico369-stack/RunRunZero/commits/main)
+- 2026-12-24 · Doc Element · su sección · 4.0.0 y evidencias de autoría · [194cc6c](https://github.com/juanfeliperico369-stack/doczero/commit/194cc6c)
+- 2026-12-25 · NEXUS CAOS · su sección · 3.0.0: campaña, 10 idiomas, red local y descargas · [003587d](https://github.com/juanfeliperico369-stack/unonexus/commit/003587d)
+- 2026-12-25 · Run City · su sección · release v0.65.0 · [v0.65.0-5f2c4cb](https://github.com/juanfeliperico369-stack/Run-City/releases/tag/v0.65.0-5f2c4cb)
+- 2026-12-25 · Todo · gestor · corte del 25‑dic · esta rama
